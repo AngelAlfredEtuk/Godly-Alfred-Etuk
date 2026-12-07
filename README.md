@@ -4,7 +4,7 @@ My GitHub profile: AI automations with n8n and Claude · A-E ORLA Automations
 
 I build AI automations that solve real problems in Nigeria, under **A-E ORLA Automations**.
 
-🌊 **Featured project: [FLOOD-BOT](https://github.com/YOUR-USERNAME/flood-bot)**: turns free river and rainfall forecasts into
+🌊 **Featured project: FLOOD-BOT(https://github.com/AngelAlfredEtuk/flood-bot)**: turns free river and rainfall forecasts into
 local-language flood alerts (Pidgin, Hausa, Igbo, Yoruba) for riverine communities, with a human approving every alert.
 Built for the Claude Builders Club at Miva Open University.
 
@@ -12,4 +12,6 @@ Built for the Claude Builders Club at Miva Open University.
 
 🎓 Student at Miva Open University · Member of the Claude Builders Club
 
-📫 Connect with me on [LinkedIn](YOUR-LINKEDIN-LINK)
+📫 Connect with me on LinkedIn: www.linkedin.com/in/godly-etuk-310548409
+
+
